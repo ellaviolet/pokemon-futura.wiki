@@ -6,7 +6,7 @@
 
 ## Gym Leaders & Elite Four
 * [Gym Leaders](https://github.com/ellaviolet/pokemon-futura/wiki/Gym-Leaders)
-* [Elite Four](https://github.com/ellaviolet/pokemon-futura/wiki/Elite-Four)
+* [Elite Four](https://github.com/ellaviolet/pokemon-futura/wiki/Elite-Four-&-Champion)
 
 ## Walkthrough
 * [Gym 1](https://github.com/ellaviolet/pokemon-futura/wiki/Walkthrough-%E2%80%90-Gym-1)
